@@ -4,14 +4,14 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie zákona účinné od **2. 12. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu spracovania (8. 12. 2026). Slov-Lex eviduje k zákonu desať časových znení; budúce znenie nie je ku dňu spracovania evidované. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad. Prechodné ustanovenia, ktorých obdobie už uplynulo (§ 30 a § 30b), sú vyložené z hľadiska ich významu pre posúdenie postupov v minulosti a pre výklad nadväzujúcich ustanovení.
+Komentár vykladá znenie zákona účinné od **19. 12. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu aktualizácie (23. 12. 2026). Komentár bol aktualizovaný na znenie účinné od 19. 12. 2026; prepracované boli ustanovenia § 16 a § 30a. Zmeny vyplývajú z novely vykonanej zákonom č. 342/2026 Z. z. Slov-Lex eviduje k zákonu jedenásť časových znení; budúce znenie nie je ku dňu aktualizácie evidované. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad. Prechodné ustanovenia, ktorých obdobie už uplynulo (§ 30 a § 30b), sú vyložené z hľadiska ich významu pre posúdenie postupov v minulosti a pre výklad nadväzujúcich ustanovení.
 
 ## Základné údaje
 
 - **Číslo:** 192/2023 Z. z., **Názov:** zákon o registri trestov a o zmene a doplnení niektorých zákonov
 - **Účinnosť:** postupne — dňom vyhlásenia, jadro úpravy od 1. októbra 2023 a nové druhy verejných listín od 12. júna 2026 (čl. VIII)
-- **Konsolidované znenie účinné od:** 2. 12. 2026
-- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2023/192/20261202.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2023/192/ZZ_2023_192_20261202.pdf)
+- **Konsolidované znenie účinné od:** 19. 12. 2026
+- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2023/192/20261219.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2023/192/ZZ_2023_192_20261219.pdf)
 - **Rozsah komentára:** 44 jednotiek (§ 1 – § 32 čl. I, čl. II – čl. VIII a dve prílohy) v 4 kapitolách
 - **Zrušený predpis:** zákon č. 330/2007 Z. z. o registri trestov a o zmene a doplnení niektorých zákonov (§ 32)
 
@@ -43,7 +43,7 @@ Zákon sa člení na osem článkov a dve prílohy:
 
 ## Odstupňovaný systém verejných listín
 
-Ťažiskom zákona je šesť verejných listín podľa § 11 ods. 1, ktoré sa líšia rozsahom informácií aj okruhom žiadateľov. Výpis z registra trestov (§ 12) obsahuje len nezahladené odsúdenia a vydáva sa dotknutej osobe alebo orgánu podľa § 13. Výpis pre prácu s deťmi a mládežou (§ 15) zahŕňa aj zahladené odsúdenia za trestné činy proti deťom, špecializovaný výpis (§ 16) zahladené odsúdenia za vymedzené úmyselné trestné činy desať rokov od zahladenia a výpis na účely bezpečnostnej kontroly (§ 16a) odsúdenia štátnych príslušníkov tretích krajín za vymedzené trestné činy. Odpis pre vybrané povolania a civilný proces (§ 19) obsahuje všetky odsúdenia vrátane zahladených a odpis registra trestov (§ 20) navyše aj podmienečné zastavenia trestného stíhania, zmiery a neuznané cudzie odsúdenia. Okruh trestných činov pre § 15, § 16 a § 16a určujú číselníky vydané podľa § 29 ods. 1.
+Ťažiskom zákona je šesť verejných listín podľa § 11 ods. 1, ktoré sa líšia rozsahom informácií aj okruhom žiadateľov. Výpis z registra trestov (§ 12) obsahuje len nezahladené odsúdenia a vydáva sa dotknutej osobe alebo orgánu podľa § 13. Výpis pre prácu s deťmi a mládežou (§ 15) zahŕňa aj zahladené odsúdenia za trestné činy proti deťom, špecializovaný výpis (§ 16) zahladené odsúdenia za vymedzené úmyselné trestné činy (od 19. 12. 2026 bez časového obmedzenia) a výpis na účely bezpečnostnej kontroly (§ 16a) odsúdenia štátnych príslušníkov tretích krajín za vymedzené trestné činy; tento výpis sa však podľa § 30a vydáva až odo dňa začatia prevádzky systému ECRIS-TCN. Odpis pre vybrané povolania a civilný proces (§ 19) obsahuje všetky odsúdenia vrátane zahladených a odpis registra trestov (§ 20) navyše aj podmienečné zastavenia trestného stíhania, zmiery a neuznané cudzie odsúdenia. Okruh trestných činov pre § 15, § 16 a § 16a určujú číselníky vydané podľa § 29 ods. 1.
 
 ## Členenie komentára
 
@@ -56,7 +56,7 @@ Novelizačné články II až VII sú komentované z hľadiska ich významu pre 
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 2. 12. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu. Príloha č. 1 je na Slov-Lexe dostupná ako samostatný súbor, preto jej grafická podoba nie je súčasťou prevzatého znenia.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 19. 12. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu. Príloha č. 1 je na Slov-Lexe dostupná ako samostatný súbor, preto jej grafická podoba nie je súčasťou prevzatého znenia.
 
 ## Licencia a výhrada
 
